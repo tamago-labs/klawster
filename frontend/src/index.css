@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Custom Colors - Blue Theme */
+  --color-bg-primary: #0c1929;
+  --color-bg-secondary: #132847;
+  --color-bg-tertiary: #1a3a5c;
+  --color-accent-cyan: #3edfdf;
+  --color-accent-cyan-hover: #2dd4d4;
+  --color-accent-blue: #3b82f6;
+  --color-accent-blue-hover: #2563eb;
+  --color-blue-900: #1e3a8a;
+  --color-blue-800: #1e40af;
+  --color-blue-700: #1d4ed8;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+  --color-border-color: #1a3a5c;
+
+  /* Custom Fonts */
+  --font-space: "Space Mono", monospace;
+  --font-inter: Inter, sans-serif;
+
+  /* Custom Animations */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-blink: blink 2s infinite;
+}
+
+/* Keyframes - defined outside @theme block */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
